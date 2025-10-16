@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 🎀 Happy Birthday Princess! 🎀</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to right, #ffe6f0, #ffccff);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff3399;
+            font-size: 60px;
+            margin-top: 50px;
+            animation: bounce 2s infinite;
+        }
+
+        p {
+            font-size: 24px;
+            color: #660066;
+        }
+
+        .balloon {
+            width: 50px;
+            height: 70px;
+            background: pink;
+            border-radius: 50% 50% 50% 50%;
+            position: absolute;
+            bottom: -100px;
+            animation: floatUp linear infinite;
+        }
+
+        .balloon::after {
+            content: '';
+            width: 2px;
+            height: 30px;
+            background: #ff66b2;
+            position: absolute;
+            top: 70px;
+            left: 50%;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-1000px); }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>🎀 Happy Birthday! 🎀</h1>
+    <p>Wishing you a magical day filled with love, happiness, and sparkles! ✨</p>
+
+    <!-- Balloons -->
+    <div class="balloon" style="left: 10%; animation-duration: 8s; background: #ff99cc;"></div>
+    <div class="balloon" style="left: 30%; animation-duration: 10s; background: #ff66ff;"></div>
+    <div class="balloon" style="left: 50%; animation-duration: 12s; background: #ff3399;"></div>
+    <div class="balloon" style="left: 70%; animation-duration: 9s; background: #ff66b2;"></div>
+    <div class="balloon" style="left: 90%; animation-duration: 11s; background: #ffccff;"></div>
+    <h1 style="font-style: inherit;"> Pruthvi </h1>
+    <img src="pruthvi.jpg" alt="pruthvi" width="500" height="600">
+</body>
+</html>

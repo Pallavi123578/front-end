@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../Downloads/React-Projects"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501
+	}
+}
